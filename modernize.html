@@ -22,7 +22,10 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="case.css">
 <style>
-.case-hero{--tint:rgba(70,220,120,.16)}a{color:inherit}a:hover{color:var(--ink)}
+.case-hero{--tint:rgba(70,220,120,.16)}
+.case-hero.mz-h{min-height:100dvh}
+.mz-bg{position:absolute;top:0;left:0;width:100%;height:min(100vh,1000px);object-fit:cover;object-position:50% 70%;display:block;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+.case-hero.mz-h .wrap{z-index:1}a{color:inherit}a:hover{color:var(--ink)}
 .ss{font-size:1.35em;line-height:0;vertical-align:-.06em;display:inline-block;margin:0 .05em}
 .mz-hero{position:relative;width:min(300px,70vw);aspect-ratio:436/903;margin:0 auto 36px}
 .mz-hero img{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -51,7 +54,7 @@
 <body>
 <nav class="nav" id="nav"><div class="wrap"><a href="about.html" class="back">About</a><span class="proj">Mini project&nbsp;<span class="ss">⋆</span>&nbsp;Modernize Widget App</span></div></nav>
 <main>
-<section class="case-hero" data-screen-label="01 Hero"><div class="glow"></div><div class="wrap">
+<section class="case-hero mz-h" data-screen-label="01 Hero"><img class="mz-bg" src="assets/modernize/hero-bg.webp" alt="" aria-hidden="true" width="1536" height="864"><div class="wrap">
 <span class="ai-badge reveal"><span class="nw"><span class="ss">⋆</span>&nbsp;Mini project</span> <span class="nw"><span class="ss">⋆</span>&nbsp;36 hours</span></span>
 <div class="mz-hero reveal" role="img" aria-label="Booking app home screen switching from dark to light theme"><img src="assets/modernize/hero-dark.webp" alt="" width="436" height="903"><img class="lt" src="assets/modernize/hero-light.webp" alt="" width="436" height="903"><span class="lnw"><span class="ln"></span></span></div>
 <p class="nb-eyebrow reveal"><span class="nw">Booking app</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Web widget</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Light &amp; dark</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Design system</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Dev handoff</span></p>
