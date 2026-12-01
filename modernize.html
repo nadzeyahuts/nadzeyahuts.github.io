@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Modernize Widget App: booking app and web widget | Nadzeya Huts</title>
-<meta name="description" content="A Swedish booking platform: a widget that took over customers' websites and an app that no longer worked. One compact design system for both, light and dark, in about 20 hours of design.">
+<meta name="description" content="A Swedish booking platform: a widget that took over customers' websites and an app that no longer worked. One compact design system for both, light and dark, in 36 hours of design.">
 <meta name="robots" content="index,follow">
 <meta name="author" content="Nadzeya Huts">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Nadzeya Huts — Portfolio">
 <meta property="og:url" content="https://nadzeyahuts.github.io/modernize.html">
 <meta property="og:title" content="Modernize Widget App | Nadzeya Huts">
-<meta property="og:description" content="Booking app and web widget for a Swedish booking platform: one compact design system, light and dark, in about 20 hours of design.">
+<meta property="og:description" content="Booking app and web widget for a Swedish booking platform: one compact design system, light and dark, in 36 hours of design.">
 <meta property="og:image" content="https://nadzeyahuts.github.io/assets/modernize/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nadzeyahuts.github.io/assets/modernize/hero.webp">
 <meta name="twitter:title" content="Modernize Widget App | Nadzeya Huts">
-<meta name="twitter:description" content="Booking app and web widget: one compact design system, light and dark, in about 20 hours of design.">
+<meta name="twitter:description" content="Booking app and web widget: one compact design system, light and dark, in 36 hours of design.">
 <link rel="canonical" href="https://nadzeyahuts.github.io/modernize.html">
 <link rel="stylesheet" href="portfolio.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -24,10 +24,20 @@
 <style>
 .case-hero{--tint:rgba(70,220,120,.16)}a{color:inherit}a:hover{color:var(--ink)}
 .ss{font-size:1.35em;line-height:0;vertical-align:-.06em;display:inline-block;margin:0 .05em}
-.mz-hero{width:100%;max-width:640px;margin:0 auto 32px;border-radius:20px;overflow:hidden;aspect-ratio:1120/960;background:#0b0b0d}
-.mz-hero img{width:100%;height:100%;object-fit:cover;display:block}
-.mz-before{margin-top:34px;border-radius:18px;overflow:hidden;background:#fff}
-.mz-before img{width:100%;display:block}
+.mz-hero{position:relative;width:min(300px,70vw);aspect-ratio:436/903;margin:0 auto 36px}
+.mz-hero img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mz-hero .lt{clip-path:inset(0 100% 0 0);animation:mzWipe 10s cubic-bezier(.65,0,.35,1) infinite}
+.mz-hero .lnw{position:absolute;inset:0;pointer-events:none;animation:mzLine 10s cubic-bezier(.65,0,.35,1) infinite}
+.mz-hero .ln{position:absolute;top:3%;bottom:3%;left:-1px;width:2px;border-radius:2px;background:linear-gradient(transparent,#fff 18%,#fff 82%,transparent);box-shadow:0 0 18px 2px rgba(255,255,255,.35);animation:mzFade 10s ease-in-out infinite}
+@keyframes mzWipe{0%,12%{clip-path:inset(0 100% 0 0)}44%,62%{clip-path:inset(0 0 0 0)}94%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes mzLine{0%,12%{transform:translateX(0)}44%,62%{transform:translateX(100%)}94%,100%{transform:translateX(0)}}
+@keyframes mzFade{0%,10%{opacity:0}15%,41%{opacity:1}46%,60%{opacity:0}65%,91%{opacity:1}96%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.mz-hero .lt,.mz-hero .lnw,.mz-hero .ln{animation:none}.mz-hero .lnw{display:none}}
+.mz-before{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:center}
+.mz-before figure{margin:0;border-radius:16px;overflow:hidden;background:#fff}
+.mz-before img{width:100%;height:auto;display:block}
+.mz-before ul{margin:12px 0 0;padding-left:18px;line-height:1.6;opacity:.85}
+@media(max-width:800px){.mz-before{grid-template-columns:1fr;gap:22px}}
 @media(min-width:900px){.mz-3 .steps{grid-template-columns:repeat(3,1fr)}.mz-5 .steps{grid-template-columns:repeat(5,1fr)}}
 .mz-cap{margin:12px 0 0;opacity:.6;font-size:.9rem}
 .mz-phone{display:flex;justify-content:center;padding:28px 0;background:rgba(255,255,255,.03);border-radius:18px}
@@ -36,23 +46,23 @@
 .mz-quote small{display:block;margin-top:14px;font-size:.9rem;opacity:.6}
 </style>
 <link rel="stylesheet" href="motion.css"><script src="motion.js" defer></script><meta name="theme-color" content="#121115">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","name":"Modernize Widget App","description":"Booking app and web widget for a Swedish booking platform: one compact design system, light and dark, in about 20 hours of design.","url":"https://nadzeyahuts.github.io/modernize.html","image":"https://nadzeyahuts.github.io/assets/modernize/hero.webp","inLanguage":"en","author":{"@id":"https://nadzeyahuts.github.io/#person","@type":"Person","name":"Nadzeya Huts"},"creator":{"@id":"https://nadzeyahuts.github.io/#person"},"isPartOf":{"@id":"https://nadzeyahuts.github.io/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nadzeyahuts.github.io/"},{"@type":"ListItem","position":2,"name":"About","item":"https://nadzeyahuts.github.io/about.html"},{"@type":"ListItem","position":3,"name":"Modernize Widget App","item":"https://nadzeyahuts.github.io/modernize.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","name":"Modernize Widget App","description":"Booking app and web widget for a Swedish booking platform: one compact design system, light and dark, in 36 hours of design.","url":"https://nadzeyahuts.github.io/modernize.html","image":"https://nadzeyahuts.github.io/assets/modernize/hero.webp","inLanguage":"en","author":{"@id":"https://nadzeyahuts.github.io/#person","@type":"Person","name":"Nadzeya Huts"},"creator":{"@id":"https://nadzeyahuts.github.io/#person"},"isPartOf":{"@id":"https://nadzeyahuts.github.io/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nadzeyahuts.github.io/"},{"@type":"ListItem","position":2,"name":"About","item":"https://nadzeyahuts.github.io/about.html"},{"@type":"ListItem","position":3,"name":"Modernize Widget App","item":"https://nadzeyahuts.github.io/modernize.html"}]}]}</script>
 </head>
 <body>
 <nav class="nav" id="nav"><div class="wrap"><a href="about.html" class="back">About</a><span class="proj">Mini project&nbsp;<span class="ss">⋆</span>&nbsp;Modernize Widget App</span></div></nav>
 <main>
 <section class="case-hero" data-screen-label="01 Hero"><div class="glow"></div><div class="wrap">
-<span class="ai-badge reveal"><span class="nw"><span class="ss">⋆</span>&nbsp;Mini project</span> <span class="nw"><span class="ss">⋆</span>&nbsp;~20 hours</span></span>
-<div class="mz-hero reveal"><img src="assets/modernize/hero.webp" alt="Booking app home screen in dark and light themes" width="1120" height="960"></div>
+<span class="ai-badge reveal"><span class="nw"><span class="ss">⋆</span>&nbsp;Mini project</span> <span class="nw"><span class="ss">⋆</span>&nbsp;36 hours</span></span>
+<div class="mz-hero reveal" role="img" aria-label="Booking app home screen switching from dark to light theme"><img src="assets/modernize/hero-dark.webp" alt="" width="436" height="903"><img class="lt" src="assets/modernize/hero-light.webp" alt="" width="436" height="903"><span class="lnw"><span class="ln"></span></span></div>
 <p class="nb-eyebrow reveal"><span class="nw">Booking app</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Web widget</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Light &amp; dark</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Design system</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Dev handoff</span></p>
 <h1 class="nb-title reveal">Modernize Widget App</h1>
-<p class="nb-sub reveal" style="max-width:44ch">The booking widget took over half of the customer's website. The app no longer worked. In about 20 hours of design we made one compact system for both.</p>
+<p class="nb-sub reveal" style="max-width:44ch">The booking widget took over half of the customer's website. The app no longer worked. In 36 hours of design we made one compact system for both.</p>
 <div class="hero-cta reveal" style="display:flex;gap:13px;flex-wrap:wrap;justify-content:center;margin-top:28px"><a class="btn solid" href="mailto:nadzeyahuts@gmail.com">Contact me</a><a class="btn" href="Nadzeya-Huts-CV.pdf" download>CV</a></div>
-<div class="nb-statcard reveal"><div class="st"><div class="n">~20 hours</div><div class="l">of design work</div></div><div class="st"><div class="n">2 themes</div><div class="l"><span class="nw">Light</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Dark</span></div></div><div class="st"><div class="n">3 weeks</div><div class="l">from brief to development</div></div></div>
+<div class="nb-statcard reveal"><div class="st"><div class="n">36 hours</div><div class="l">of design work</div></div><div class="st"><div class="n">2 themes</div><div class="l"><span class="nw">Light</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Dark</span></div></div><div class="st"><div class="n">3 weeks</div><div class="l">from brief to development</div></div></div>
 </div></section>
 
 <section class="s tight" data-screen-label="02 Background"><div class="wrap meta-grid">
-<dl class="reveal"><div class="meta-row"><dt>Timeline:</dt><dd>Aug – Sep 2026, about 20 hours</dd></div><div class="meta-row"><dt>Tools:</dt><dd>Figma, Figma Variables, Dev Mode</dd></div><div class="meta-row"><dt>Scope:</dt><dd>Home, venue page, time selection, checkout, bookings and cancellation, settings. Design system for light and dark themes.</dd></div><div class="meta-row"><dt>Role:</dt><dd>Senior Product Designer (UX/UI)</dd></div><div class="meta-row"><dt>Client:</dt><dd>Agendo, a Swedish booking platform for venues: golf simulators, padel, dance studios, arenas</dd></div></dl>
+<dl class="reveal"><div class="meta-row"><dt>Timeline:</dt><dd>Aug – Sep 2026, 36 hours</dd></div><div class="meta-row"><dt>Tools:</dt><dd>Figma, Figma Variables, Dev Mode</dd></div><div class="meta-row"><dt>Scope:</dt><dd>Home, venue page, time selection, checkout, bookings and cancellation, settings. Design system for light and dark themes.</dd></div><div class="meta-row"><dt>Role:</dt><dd>Senior Product Designer (UX/UI)</dd></div><div class="meta-row"><dt>Client:</dt><dd>Agendo, a Swedish booking platform for venues: golf simulators, padel, dance studios, arenas</dd></div></dl>
 <div class="prose reveal"><h3 aria-level="2">Background</h3><p>Agendo gives venues an admin panel and a <strong>booking widget</strong> that sits on the venue's own website. Their customers also had a mobile app, but it <strong>no longer worked</strong>.</p><h3>The brief</h3><p>Modernize the widget and the app as <strong>one product</strong>. The app needs a Home screen. The widget does not, because it already lives on the venue's site. Everything else should be shared.</p><h3>What I had</h3><p>Access to the staging widget, screenshots of the old app and a quick Figma sketch by the founder. Plus a chat where we made decisions the same day.</p></div>
 </div></section>
 
@@ -66,8 +76,8 @@
 <div class="step"><span class="k">05&nbsp;<span class="ss">⋆</span>&nbsp;Booking</span><h4>Hidden multi-booking</h4><p>You could book several slots at once, but nothing said so.</p></div>
 <div class="step"><span class="k">06&nbsp;<span class="ss">⋆</span>&nbsp;Navigation</span><h4>Lost progress</h4><p>Tap another tab in the middle of a booking and the step was gone.</p></div>
 </div>
-<div class="mz-before reveal"><img src="assets/modernize/before.webp" alt="Screens of the old booking app" loading="lazy" width="1450" height="402"></div>
-<p class="mz-cap reveal">Before: the old app, which no longer worked.</p>
+<div class="mz-before reveal"><figure><img src="assets/modernize/before.webp" alt="Screens of the old booking app" loading="lazy" width="2180" height="927"></figure>
+<div class="prose"><h3>Before</h3><p>The old app, which no longer worked:</p><ul><li>Five tabs in the bottom bar and a notification badge with 300+ unread.</li><li>Offers as loud red cards that look like warnings.</li><li>A calendar where a day can end in “There are no available times”.</li><li>Accounts as bright teal and orange blocks.</li><li>No dark theme.</li></ul></div></div>
 </div></section>
 
 <section class="s" data-screen-label="04 Solution"><div class="wrap">
