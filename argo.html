@@ -25,16 +25,23 @@
 .case-hero{--tint:rgba(226,190,120,.18)}
 a{color:inherit}a:hover{color:var(--ink)}
 .ss{font-size:1.35em;line-height:0;vertical-align:-.06em;display:inline-block;margin:0 .05em}
-.ag-hero{position:relative;width:min(860px,92vw);margin:0 auto 40px;padding-right:min(150px,16vw)}
-.ag-hero .dk{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.ag-hero .mb{position:absolute;right:0;bottom:-26px;width:min(210px,24vw);height:auto;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.5);border:6px solid #26262b}
-.ag-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.ag-hero{position:relative;width:min(900px,94vw);margin:0 auto 48px;padding-right:min(170px,17vw)}
+.tab{position:relative;aspect-ratio:4/3;border-radius:28px;padding:14px;background:#26262b;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 30px 80px rgba(0,0,0,.5)}
+.tab .scr{height:100%;overflow:hidden;border-radius:16px;background:#f9f7f2}
+.tab .scr img{width:100%;height:auto;display:block}
+.ph{position:relative;aspect-ratio:402/874;border-radius:34px;padding:8px;background:#26262b;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 24px 60px rgba(0,0,0,.5)}
+.ph .scr{height:100%;overflow:hidden;border-radius:27px;background:#f9f7f2}
+.ph .scr img{width:100%;height:auto;display:block}
+.scroll{overflow-y:auto!important;scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.25) transparent;overscroll-behavior:contain}
+.scroll:focus-visible{outline:2px solid #e2be78;outline-offset:2px}
+.ag-hero .ph{position:absolute;right:0;bottom:-30px;width:min(230px,25vw)}
+.ag-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:32px}
+.ag-pair.mob figure .ph{width:min(300px,100%);margin:0 auto}
+.ag-three{display:grid;grid-template-columns:repeat(3,minmax(0,280px));justify-content:center;gap:32px;margin-top:32px}
+@media(max-width:860px){.ag-three{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(220px,70vw);overflow-x:auto;scroll-snap-type:x mandatory;justify-content:start;padding-bottom:10px}.ag-three .ph{scroll-snap-align:start}}
 .ag-pair figure{margin:0}
-.ag-pair .img{background:#f6f3ec;border-radius:16px;padding:18px;display:flex;justify-content:center}
-.ag-pair img{max-width:100%;height:auto;display:block;border-radius:6px}
 .ag-pair figcaption{margin-top:14px;font-size:.95rem;line-height:1.55;opacity:.85}
 .ag-pair figcaption b{display:block;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;opacity:.6;margin-bottom:4px;font-weight:600}
-.ag-tiles img{width:min(260px,100%)}.ag-tiles .img{align-items:flex-start}
 .ag-block{margin-top:72px}
 .ag-block:first-of-type{margin-top:40px}
 .ag-h3{font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:500;margin:0}
@@ -59,7 +66,7 @@ a{color:inherit}a:hover{color:var(--ink)}
 <main>
 <section class="case-hero" data-screen-label="01 Hero"><div class="wrap">
 <span class="ai-badge reveal"><span class="nw"><span class="ss">⋆</span>&nbsp;Existing product</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Design review</span> <span class="nw"><span class="ss">⋆</span>&nbsp;40+ emails</span></span>
-<div class="ag-hero reveal" role="img" aria-label="Argo storage fees page on desktop and mobile"><img class="dk" src="assets/argo/hero-desktop.webp" alt="" width="1038" height="744"><img class="mb" src="assets/argo/hero-mobile.webp" alt="" width="281" height="892"></div>
+<div class="ag-hero reveal" role="img" aria-label="Argo dashboard on a tablet and on a phone"><div class="tab"><div class="scr"><img src="assets/argo/hero-tablet.webp" alt="" width="1440" height="1080"></div></div><div class="ph"><div class="scr"><img src="assets/argo/hero-phone.webp" alt="" width="390" height="844"></div></div></div>
 <p class="nb-eyebrow reveal"><span class="nw">Fintech</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Gold wallet</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Web &amp; mobile</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Email system</span></p>
 <h1 class="nb-title reveal">Argo</h1>
 <p class="nb-sub reveal" style="max-width:46ch">A wallet for buying and holding physical gold online. I took over the design from another designer, added new features, fixed what got in the users' way and designed every email the product sends.</p>
@@ -88,16 +95,18 @@ a{color:inherit}a:hover{color:var(--ink)}
 <div class="reveal"><span class="kicker">Before and after</span><h2 class="sec">Same product, less friction.</h2></div>
 
 <div class="ag-block reveal"><span class="ag-k">01&nbsp;<span class="ss">⋆</span>&nbsp;Payment flow</span><h3 class="ag-h3">The main button, always under the thumb</h3>
-<div class="ag-pair"><figure><div class="img"><img src="assets/argo/buttons-before.webp" alt="Old storage fee payment screens" loading="lazy" width="576" height="310"></div><figcaption><b>Before</b>Each step was a separate full screen. The button order changed from screen to screen: “Proceed” was at the bottom, then at the top, then “View transactions” sat above “Close”.</figcaption></figure>
-<figure><div class="img"><img src="assets/argo/buttons-after.webp" alt="New storage fee payment in a bottom sheet" loading="lazy" width="576" height="310"></div><figcaption><b>After</b>The payment opens in a <strong>bottom sheet</strong>, so the user still sees the page and the warning behind it. The order is the same on every step: “Cancel” on top, the main action at the bottom, closest to the thumb.</figcaption></figure></div></div>
+<p class="lead-p" style="max-width:62ch;margin-top:14px"><b>Before:</b> each step of the payment was a separate full screen, and the button order changed from screen to screen: “Proceed” at the bottom, then at the top, then “View transactions” above “Close”.</p>
+<div class="ag-three"><div class="ph"><div class="scr"><img src="assets/argo/sheet-1.webp" alt="Storage fee payment in a bottom sheet" loading="lazy" width="390" height="844"></div></div><div class="ph"><div class="scr"><img src="assets/argo/sheet-2.webp" alt="Choosing a debit card in the bottom sheet" loading="lazy" width="390" height="844"></div></div><div class="ph"><div class="scr"><img src="assets/argo/sheet-3.webp" alt="Success state in the bottom sheet" loading="lazy" width="390" height="844"></div></div></div>
+<p class="ag-cap" style="max-width:62ch"><b>After:</b> the payment opens in a <strong>bottom sheet</strong>, so the user still sees the page and the warning behind it. The order is the same on every step: “Cancel” on top, the main action at the bottom, closest to the thumb.</p></div>
 
 <div class="ag-block reveal"><span class="ag-k">02&nbsp;<span class="ss">⋆</span>&nbsp;Transactions on mobile</span><h3 class="ag-h3">From a tiny table to cards you can read</h3>
-<div class="ag-pair ag-tiles"><figure><div class="img"><img src="assets/argo/tiles-before.webp" alt="Old mobile transactions table" loading="lazy" width="158" height="250"></div><figcaption><b>Before</b>A desktop table squeezed into a phone: four columns, very small text and three separate filters above it.</figcaption></figure>
-<figure><div class="img"><img src="assets/argo/tiles-after.webp" alt="New mobile transaction cards" loading="lazy" width="154" height="330"></div><figcaption><b>After</b>Each transaction is a <strong>card</strong>: type and amount on top, then ID, status and date. One “Sort by” control replaces the row of filters.</figcaption></figure></div></div>
+<div class="ag-pair mob"><figure><div class="ph"><div class="scr scroll" tabindex="0" aria-label="Old mobile home, scrollable"><img src="assets/argo/mob-before.webp" alt="Old mobile home with a transactions table" loading="lazy" width="390" height="2164"></div></div><figcaption><b>Before</b>A desktop table squeezed into a phone: small text, columns that barely fit and three separate filters above it.</figcaption></figure>
+<figure><div class="ph"><div class="scr scroll" tabindex="0" aria-label="New mobile home, scrollable"><img src="assets/argo/mob-after.webp" alt="New mobile home with transaction cards" loading="lazy" width="390" height="2187"></div></div><figcaption><b>After</b>Each transaction is a <strong>card</strong> grouped by date: type and amount on top, details on tap. One “Sort by” control and a filter button replace the row of filters. Wallet icons instead of flags.</figcaption></figure></div>
+<p class="ag-cap">Scroll inside each phone to see the full screen.</p></div>
 
 <div class="ag-block reveal"><span class="ag-k">03&nbsp;<span class="ss">⋆</span>&nbsp;After MVP</span><h3 class="ag-h3">Balances that answer one question each</h3>
-<div class="ag-pair"><figure><div class="img"><img src="assets/argo/mvp-before.webp" alt="Old desktop balances" loading="lazy" width="504" height="194"></div><figcaption><b>Before</b>A total in the greeting, then “available”, “not available” and the metal price all in one small card. Currency wallets marked with flags.</figcaption></figure>
-<figure><div class="img"><img src="assets/argo/mvp-after.webp" alt="Suggested desktop balances" loading="lazy" width="497" height="194"></div><figcaption><b>After</b>The gold card shows weight, value in dollars, today's change and the price per ounce. Cash wallets get <strong>wallet icons</strong> instead of flags. A suggestion for the next release.</figcaption></figure></div></div>
+<div class="ag-pair"><figure><div class="tab"><div class="scr scroll" tabindex="0" aria-label="Old desktop dashboard, scrollable"><img src="assets/argo/desk-before.webp" alt="Old desktop dashboard" loading="lazy" width="1440" height="1669"></div></div><figcaption><b>Before</b>A total in the greeting, then “available”, “not available” and the metal price all in one small card. Currency wallets marked with flags.</figcaption></figure>
+<figure><div class="tab"><div class="scr scroll" tabindex="0" aria-label="Suggested desktop dashboard, scrollable"><img src="assets/argo/desk-after.webp" alt="Suggested desktop dashboard" loading="lazy" width="1440" height="1711"></div></div><figcaption><b>After</b>The gold card shows weight, value in dollars, today's change and the price per ounce. Cash wallets get <strong>wallet icons</strong> instead of flags. A suggestion for the next release.</figcaption></figure></div></div>
 </div></section>
 
 <section class="s" data-screen-label="05 Emails"><div class="wrap">
