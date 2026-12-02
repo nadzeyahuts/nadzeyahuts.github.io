@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="portfolio.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script src="assets/vendor/topojson-client.min.js"></script>
 <style>
 body { background: #121115; overflow-x: hidden; }
 #stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
@@ -156,9 +156,9 @@ a.mini{color:inherit}a.mini:hover{border-color:rgba(89,188,111,.45)}.mini .ph{wi
 })();
 </script>
 <script type="module">
-import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { feature } from 'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/+esm';
+import * as THREE from './assets/vendor/three.module.min.js';
+import { OrbitControls } from './assets/vendor/OrbitControls.js';
+const { feature } = window.topojson;
 // Projects by country — edit freely: [country, lat, lon, [icon, name, tags, year, link]]
 const I={tg:'assets/icon-together.webp',ire:'assets/icon-4ire.webp',rwa:'assets/icon-4ire-rwa.webp',tons:'assets/icon-tons.webp',nb:'assets/icon-neobank.webp',sn:'assets/ai/icon-sentinel.svg',nv:'assets/ai/icon-nova.svg',eb:'assets/ai/icon-earthbyt.svg'};
 // [country, lat, lon, [[icon|null, name, theses, year, link]]] — icon null = monogram until the SVG is added
@@ -220,7 +220,7 @@ const setHL=(name)=>{if(name===hlName)return;hlName=name;const x=hlC.getContext(
   else{const pl=PLACES.find(q=>q[0]===name);if(pl){const X=lx(pl[2]),Y=ly(pl[1]);x.strokeStyle='#59BC6F';x.lineWidth=3;x.shadowColor='rgba(89,188,111,.9)';x.shadowBlur=12;x.beginPath();x.arc(X,Y,16,0,7);x.stroke();}}}
  hlTex.needsUpdate=true;};
 window.__hl=setHL;
-fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(x=>x.json()).then(topo=>{
+fetch('assets/vendor/countries-110m.json').then(x=>x.json()).then(topo=>{
  FEATS=feature(topo,topo.objects.countries).features;drawLand();
 }).catch(()=>{});
 // points
