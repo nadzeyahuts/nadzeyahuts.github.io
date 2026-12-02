@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Argo: digital gold wallet, design review and email system | Nadzeya Huts</title>
+<meta name="description" content="Argo lets people in Canada buy and hold physical gold online. I took over an existing design, fixed what got in the users' way and designed a system of 40+ transactional emails.">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Nadzeya Huts">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nadzeya Huts — Portfolio">
+<meta property="og:url" content="https://nadzeyahuts.github.io/argo.html">
+<meta property="og:title" content="Argo: digital gold wallet | Nadzeya Huts">
+<meta property="og:description" content="Design review of an existing gold wallet, web and mobile, plus a system of 40+ transactional emails.">
+<meta property="og:image" content="https://nadzeyahuts.github.io/assets/argo/og.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nadzeyahuts.github.io/assets/argo/og.webp">
+<meta name="twitter:title" content="Argo: digital gold wallet | Nadzeya Huts">
+<meta name="twitter:description" content="Design review of an existing gold wallet plus a system of 40+ transactional emails.">
+<link rel="canonical" href="https://nadzeyahuts.github.io/argo.html">
+<link rel="stylesheet" href="portfolio.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="case.css">
+<style>
+.case-hero{--tint:rgba(226,190,120,.18)}
+a{color:inherit}a:hover{color:var(--ink)}
+.ss{font-size:1.35em;line-height:0;vertical-align:-.06em;display:inline-block;margin:0 .05em}
+.ag-hero{position:relative;width:min(860px,92vw);margin:0 auto 40px;padding-right:min(150px,16vw)}
+.ag-hero .dk{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.ag-hero .mb{position:absolute;right:0;bottom:-26px;width:min(210px,24vw);height:auto;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.5);border:6px solid #26262b}
+.ag-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px}
+.ag-pair figure{margin:0}
+.ag-pair .img{background:#f6f3ec;border-radius:16px;padding:18px;display:flex;justify-content:center}
+.ag-pair img{max-width:100%;height:auto;display:block;border-radius:6px}
+.ag-pair figcaption{margin-top:14px;font-size:.95rem;line-height:1.55;opacity:.85}
+.ag-pair figcaption b{display:block;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;opacity:.6;margin-bottom:4px;font-weight:600}
+.ag-tiles img{width:min(260px,100%)}.ag-tiles .img{align-items:flex-start}
+.ag-block{margin-top:72px}
+.ag-block:first-of-type{margin-top:40px}
+.ag-h3{font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:500;margin:0}
+.ag-k{display:block;margin-bottom:8px;font-size:.8rem;opacity:.55;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:760px){.ag-pair{grid-template-columns:1fr}}
+.ag-chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.ag-chips li{padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);font-size:.9rem}
+.ag-mail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,300px);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin-top:36px}
+.ag-mail article{scroll-snap-align:start}
+.ag-mail .frame{height:440px;overflow-y:auto;border-radius:14px;background:#f6f3ec;box-shadow:0 18px 50px rgba(0,0,0,.4);scrollbar-width:thin;overscroll-behavior:contain}
+.ag-mail .frame:focus-visible{outline:2px solid #e2be78;outline-offset:2px}
+.ag-mail img{width:100%;height:auto;display:block}
+.ag-mail h4{margin:14px 0 6px;font-size:1rem}.ag-mail p{margin:0;font-size:.9rem;line-height:1.5;opacity:.8}
+.ag-cap{margin:10px 0 0;opacity:.6;font-size:.9rem}
+@media(min-width:900px){.ag-3 .steps{grid-template-columns:repeat(3,1fr)}}
+</style>
+<link rel="stylesheet" href="motion.css"><script src="motion.js" defer></script><meta name="theme-color" content="#121115">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CreativeWork","name":"Argo","description":"Design review of an existing digital gold wallet, web and mobile, plus a system of 40+ transactional emails.","url":"https://nadzeyahuts.github.io/argo.html","image":"https://nadzeyahuts.github.io/assets/argo/og.webp","inLanguage":"en","author":{"@id":"https://nadzeyahuts.github.io/#person","@type":"Person","name":"Nadzeya Huts"},"creator":{"@id":"https://nadzeyahuts.github.io/#person"},"isPartOf":{"@id":"https://nadzeyahuts.github.io/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nadzeyahuts.github.io/"},{"@type":"ListItem","position":2,"name":"About","item":"https://nadzeyahuts.github.io/about.html"},{"@type":"ListItem","position":3,"name":"Argo","item":"https://nadzeyahuts.github.io/argo.html"}]}]}</script>
+</head>
+<body>
+<nav class="nav" id="nav"><div class="wrap"><a href="about.html" class="back">About</a><span class="proj">Case&nbsp;<span class="ss">⋆</span>&nbsp;Argo</span></div></nav>
+<main>
+<section class="case-hero" data-screen-label="01 Hero"><div class="wrap">
+<span class="ai-badge reveal"><span class="nw"><span class="ss">⋆</span>&nbsp;Existing product</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Design review</span> <span class="nw"><span class="ss">⋆</span>&nbsp;40+ emails</span></span>
+<div class="ag-hero reveal" role="img" aria-label="Argo storage fees page on desktop and mobile"><img class="dk" src="assets/argo/hero-desktop.webp" alt="" width="1038" height="744"><img class="mb" src="assets/argo/hero-mobile.webp" alt="" width="281" height="892"></div>
+<p class="nb-eyebrow reveal"><span class="nw">Fintech</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Gold wallet</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Web &amp; mobile</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Email system</span></p>
+<h1 class="nb-title reveal">Argo</h1>
+<p class="nb-sub reveal" style="max-width:46ch">A wallet for buying and holding physical gold online. I took over the design from another designer, added new features, fixed what got in the users' way and designed every email the product sends.</p>
+<div class="hero-cta reveal" style="display:flex;gap:13px;flex-wrap:wrap;justify-content:center;margin-top:28px"><a class="btn solid" href="mailto:nadzeyahuts@gmail.com">Contact me</a><a class="btn" href="Nadzeya-Huts-CV.pdf" download>CV</a></div>
+<div class="nb-statcard reveal"><div class="st"><div class="n">40+</div><div class="l">transactional emails</div></div><div class="st"><div class="n">3</div><div class="l">key UX fixes</div></div><div class="st"><div class="n">6</div><div class="l">new features</div></div></div>
+</div></section>
+
+<section class="s tight" data-screen-label="02 Background"><div class="wrap meta-grid">
+<dl class="reveal"><div class="meta-row"><dt>Year:</dt><dd>2024</dd></div><div class="meta-row"><dt>Tools:</dt><dd>Figma</dd></div><div class="meta-row"><dt>Scope:</dt><dd>Design review, new features for the wallet, transactional emails for users and the admin team</dd></div><div class="meta-row"><dt>Role:</dt><dd>Product Designer (UX/UI)</dd></div><div class="meta-row"><dt>Product:</dt><dd>Argo, a digital gold platform in Canada</dd></div></dl>
+<div class="prose reveal"><h3 aria-level="2">Background</h3><p>Argo combines the <strong>security of physical gold</strong> with the convenience of a digital wallet. People deposit Canadian or US dollars, buy and sell gold, and can redeem real gold bars.</p><h3>My part</h3><p>The product already had a design. I joined to <strong>finish the application features</strong> and to review the previous designer's layouts. I did not start from zero, and I did not throw the existing work away: I kept what worked and fixed what slowed people down.</p><h3>What the review found</h3><p>Colours and typography differed from screen to screen. Key actions were not always where the thumb is. On mobile, tables were too small to read.</p></div>
+</div></section>
+
+<section class="s tight" data-screen-label="03 New features"><div class="wrap ag-3">
+<div class="reveal"><span class="kicker">What I added</span><h2 class="sec">New features on top of the existing design.</h2></div>
+<div class="steps reveal">
+<div class="step"><span class="k">01&nbsp;<span class="ss">⋆</span>&nbsp;Dashboard</span><h4 aria-level="3">Two currencies</h4><p>CAD and USD balances side by side, a CAD/USD switch for the gold price and a green or red rate-change indicator on the chart.</p></div>
+<div class="step"><span class="k">02&nbsp;<span class="ss">⋆</span>&nbsp;Buying</span><h4>Recurring buy</h4><p>Scheduled gold purchases, with recurring orders shown in My Assets next to two precious metal balances.</p></div>
+<div class="step"><span class="k">03&nbsp;<span class="ss">⋆</span>&nbsp;Payments</span><h4>Debit cards</h4><p>A new Payment methods section instead of the old Bank account page: add, edit and select debit cards right inside the buy flow.</p></div>
+<div class="step"><span class="k">04&nbsp;<span class="ss">⋆</span>&nbsp;Access</span><h4>Blocked regions and users</h4><p>Sign-in and sign-up screens for users from a province where the service is not available, and for users blocked by the platform.</p></div>
+<div class="step"><span class="k">05&nbsp;<span class="ss">⋆</span>&nbsp;Popups</span><h4>Popups that work on a phone</h4><p>Bottom sheets for mobile and two text colours that separate titles from details.</p></div>
+<div class="step"><span class="k">06&nbsp;<span class="ss">⋆</span>&nbsp;Readability</span><h4>14 px tables</h4><p>Transactions, storage fees, settings and requests brought to one readable text size.</p></div>
+</div>
+</div></section>
+
+<section class="s" data-screen-label="04 Before and after"><div class="wrap">
+<div class="reveal"><span class="kicker">Before and after</span><h2 class="sec">Same product, less friction.</h2></div>
+
+<div class="ag-block reveal"><span class="ag-k">01&nbsp;<span class="ss">⋆</span>&nbsp;Payment flow</span><h3 class="ag-h3">The main button, always under the thumb</h3>
+<div class="ag-pair"><figure><div class="img"><img src="assets/argo/buttons-before.webp" alt="Old storage fee payment screens" loading="lazy" width="576" height="310"></div><figcaption><b>Before</b>Each step was a separate full screen. The button order changed from screen to screen: “Proceed” was at the bottom, then at the top, then “View transactions” sat above “Close”.</figcaption></figure>
+<figure><div class="img"><img src="assets/argo/buttons-after.webp" alt="New storage fee payment in a bottom sheet" loading="lazy" width="576" height="310"></div><figcaption><b>After</b>The payment opens in a <strong>bottom sheet</strong>, so the user still sees the page and the warning behind it. The order is the same on every step: “Cancel” on top, the main action at the bottom, closest to the thumb.</figcaption></figure></div></div>
+
+<div class="ag-block reveal"><span class="ag-k">02&nbsp;<span class="ss">⋆</span>&nbsp;Transactions on mobile</span><h3 class="ag-h3">From a tiny table to cards you can read</h3>
+<div class="ag-pair ag-tiles"><figure><div class="img"><img src="assets/argo/tiles-before.webp" alt="Old mobile transactions table" loading="lazy" width="158" height="250"></div><figcaption><b>Before</b>A desktop table squeezed into a phone: four columns, very small text and three separate filters above it.</figcaption></figure>
+<figure><div class="img"><img src="assets/argo/tiles-after.webp" alt="New mobile transaction cards" loading="lazy" width="154" height="330"></div><figcaption><b>After</b>Each transaction is a <strong>card</strong>: type and amount on top, then ID, status and date. One “Sort by” control replaces the row of filters.</figcaption></figure></div></div>
+
+<div class="ag-block reveal"><span class="ag-k">03&nbsp;<span class="ss">⋆</span>&nbsp;After MVP</span><h3 class="ag-h3">Balances that answer one question each</h3>
+<div class="ag-pair"><figure><div class="img"><img src="assets/argo/mvp-before.webp" alt="Old desktop balances" loading="lazy" width="504" height="194"></div><figcaption><b>Before</b>A total in the greeting, then “available”, “not available” and the metal price all in one small card. Currency wallets marked with flags.</figcaption></figure>
+<figure><div class="img"><img src="assets/argo/mvp-after.webp" alt="Suggested desktop balances" loading="lazy" width="497" height="194"></div><figcaption><b>After</b>The gold card shows weight, value in dollars, today's change and the price per ounce. Cash wallets get <strong>wallet icons</strong> instead of flags. A suggestion for the next release.</figcaption></figure></div></div>
+</div></section>
+
+<section class="s" data-screen-label="05 Emails"><div class="wrap">
+<div class="reveal"><span class="kicker">Email system</span><h2 class="sec">40+ emails, one clear pattern.</h2><p class="lead-p" style="max-width:62ch">In a money product the screens are only half of the experience. The other half arrives by email: a code, a confirmation, a failed payment, a rejected document. I designed all of them, for desktop and mobile.</p></div>
+<ul class="ag-chips reveal"><li>Sign-up and security codes</li><li>Identity check (KYC)</li><li>Deposits and withdrawals</li><li>Buying, selling, redeeming gold</li><li>Statements and account changes</li><li>Support tickets</li><li>Alerts for the admin team</li></ul>
+<p class="ag-cap reveal" style="margin-top:30px">Scroll the row, and scroll inside each email.</p>
+<div class="ag-mail reveal">
+<article><div class="frame" tabindex="0" aria-label="Gold purchase confirmation email, scrollable"><img src="assets/argo/email-purchase.webp" alt="Gold purchase confirmation email" loading="lazy" width="607" height="1094"></div><h4>Purchase confirmation</h4><p>All details in one card and one button: “View transactions”.</p></article>
+<article><div class="frame" tabindex="0" aria-label="Identity verification rejected email, scrollable"><img src="assets/argo/email-kyc.webp" alt="Identity verification rejected email" loading="lazy" width="646" height="783"></div><h4>Bad news with a next step</h4><p>A rejected document comes with a link to instructions and a way back to resubmit.</p></article>
+<article><div class="frame" tabindex="0" aria-label="Gold redemption request email, scrollable"><img src="assets/argo/email-redeem.webp" alt="Gold redemption request received email" loading="lazy" width="646" height="937"></div><h4>Redemption received</h4><p>Says what happens next and where to follow the status.</p></article>
+<article><div class="frame" tabindex="0" aria-label="Monthly statement email, scrollable"><img src="assets/argo/email-statement.webp" alt="Monthly statement ready email" loading="lazy" width="634" height="620"></div><h4>Monthly statement</h4><p>Short on purpose: one sentence, one button.</p></article>
+<article><div class="frame" tabindex="0" aria-label="Admin alert email, scrollable"><img src="assets/argo/email-admin.webp" alt="Admin portal alert: pooled gold balance below threshold" loading="lazy" width="646" height="777"></div><h4>Admin alert</h4><p>For the finance team: what went wrong, why it matters and a button to fix it.</p></article>
+</div>
+<div class="steps reveal ag-3" style="margin-top:44px">
+<div class="step"><span class="k">01&nbsp;<span class="ss">⋆</span>&nbsp;Pattern</span><h4 aria-level="3">One template</h4><p>Logo, clear title, greeting, a details card, one button, support contact. Every email reads the same way.</p></div>
+<div class="step"><span class="k">02&nbsp;<span class="ss">⋆</span>&nbsp;Tone</span><h4>Always a next step</h4><p>No email ends on “failed” or “rejected”. Each one says what to do now.</p></div>
+<div class="step"><span class="k">03&nbsp;<span class="ss">⋆</span>&nbsp;Two audiences</span><h4>Users and the team</h4><p>Customer emails and internal alerts share the style, but alerts lead with the action needed.</p></div>
+</div>
+</div></section>
+
+<section class="s end" data-screen-label="Want to learn more"><div class="wrap reveal"><div class="ty">Thanks for reading</div><h2>Taking over a product someone else started?</h2><div class="end-btns"><a class="btn solid" href="mailto:nadzeyahuts@gmail.com">Let's talk</a><a class="btn" href="neobank.html">Neobank</a><a class="btn" href="modernize.html">Modernize</a></div></div></section>
+</main>
+<nav id="rail" aria-label="Section navigation"></nav>
+<button id="toTop" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path></svg></button>
+<nav aria-label="Back to home"><a id="toHome" href="index.html" aria-label="Go to portfolio home" title="Portfolio home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V21h14V9.5"></path><path d="M10 21v-6h4v6"></path></svg></a></nav>
+<footer class="f"><div class="wrap"><span class="label">© 2026 Nadzeya Huts</span><span class="label"><a href="about.html">Back to About</a></span></div></footer>
+<script src="case.js"></script>
+<script src="contact.js"></script>
+<div class="m-foot" role="region" aria-label="Site footer"><div><span>© 2026 Nadzeya Huts&nbsp;<span class="ss">⋆</span>&nbsp;Senior product designer (UX/UI) for fintech and&nbsp;Web3</span><nav aria-label="Site links"><a href="index.html">Work</a><a href="about.html">About</a><a href="cv.html">CV</a><a href="privacy.html">Privacy</a></nav></div></div></body>
+</html>
