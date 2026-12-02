@@ -23,6 +23,8 @@
 <link rel="stylesheet" href="case.css">
 <style>
 .case-hero{--tint:rgba(226,190,120,.18)}
+.ag-bg{position:absolute;top:0;left:0;width:100%;height:min(100vh,1000px);object-fit:cover;object-position:60% 75%;display:block;opacity:.85;-webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 100%);mask-image:linear-gradient(180deg,#000 50%,transparent 100%)}
+.case-hero .wrap{z-index:1}
 a{color:inherit}a:hover{color:var(--ink)}
 .ss{font-size:1.35em;line-height:0;vertical-align:-.06em;display:inline-block;margin:0 .05em}
 .ag-hero{position:relative;width:min(900px,94vw);margin:0 auto 48px;padding-right:min(170px,17vw)}
@@ -64,9 +66,9 @@ a{color:inherit}a:hover{color:var(--ink)}
 <body>
 <nav class="nav" id="nav"><div class="wrap"><a href="about.html" class="back">About</a><span class="proj">Case&nbsp;<span class="ss">⋆</span>&nbsp;Argo</span></div></nav>
 <main>
-<section class="case-hero" data-screen-label="01 Hero"><div class="wrap">
+<section class="case-hero" data-screen-label="01 Hero"><img class="ag-bg" src="assets/argo/hero-bg.webp" alt="" aria-hidden="true" width="1536" height="864"><div class="wrap">
 <span class="ai-badge reveal"><span class="nw"><span class="ss">⋆</span>&nbsp;Existing product</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Design review</span> <span class="nw"><span class="ss">⋆</span>&nbsp;40+ emails</span></span>
-<div class="ag-hero reveal" role="img" aria-label="Argo dashboard on a tablet and on a phone"><div class="tab"><div class="scr"><img src="assets/argo/hero-tablet.webp" alt="" width="1440" height="1080"></div></div><div class="ph"><div class="scr"><img src="assets/argo/hero-phone.webp" alt="" width="390" height="844"></div></div></div>
+<div class="ag-hero reveal" role="img" aria-label="Argo dashboard on a tablet and on a phone"><div class="tab face"><div class="scr"><img src="assets/argo/hero-tablet.webp" alt="" width="1440" height="1080"></div></div><div class="ph"><div class="scr"><img src="assets/argo/hero-phone.webp" alt="" width="390" height="844"></div></div></div>
 <p class="nb-eyebrow reveal"><span class="nw">Fintech</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Gold wallet</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Web &amp; mobile</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Email system</span></p>
 <h1 class="nb-title reveal">Argo</h1>
 <p class="nb-sub reveal" style="max-width:46ch">A wallet for buying and holding physical gold online. I took over the design from another designer, added new features, fixed what got in the users' way and designed every email the product sends.</p>
@@ -105,8 +107,8 @@ a{color:inherit}a:hover{color:var(--ink)}
 <p class="ag-cap">Scroll inside each phone to see the full screen.</p></div>
 
 <div class="ag-block reveal"><span class="ag-k">03&nbsp;<span class="ss">⋆</span>&nbsp;After MVP</span><h3 class="ag-h3">Balances that answer one question each</h3>
-<div class="ag-pair"><figure><div class="tab"><div class="scr scroll" tabindex="0" aria-label="Old desktop dashboard, scrollable"><img src="assets/argo/desk-before.webp" alt="Old desktop dashboard" loading="lazy" width="1440" height="1669"></div></div><figcaption><b>Before</b>A total in the greeting, then “available”, “not available” and the metal price all in one small card. Currency wallets marked with flags.</figcaption></figure>
-<figure><div class="tab"><div class="scr scroll" tabindex="0" aria-label="Suggested desktop dashboard, scrollable"><img src="assets/argo/desk-after.webp" alt="Suggested desktop dashboard" loading="lazy" width="1440" height="1711"></div></div><figcaption><b>After</b>The gold card shows weight, value in dollars, today's change and the price per ounce. Cash wallets get <strong>wallet icons</strong> instead of flags. A suggestion for the next release.</figcaption></figure></div></div>
+<div class="ag-pair"><figure><div class="tab face"><div class="scr scroll" tabindex="0" aria-label="Old desktop dashboard, scrollable"><img src="assets/argo/desk-before.webp" alt="Old desktop dashboard" loading="lazy" width="1440" height="1669"></div></div><figcaption><b>Before</b>A total in the greeting, then “available”, “not available” and the metal price all in one small card. Currency wallets marked with flags.</figcaption></figure>
+<figure><div class="tab face"><div class="scr scroll" tabindex="0" aria-label="Suggested desktop dashboard, scrollable"><img src="assets/argo/desk-after.webp" alt="Suggested desktop dashboard" loading="lazy" width="1440" height="1711"></div></div><figcaption><b>After</b>The gold card shows weight, value in dollars, today's change and the price per ounce. Cash wallets get <strong>wallet icons</strong> instead of flags. A suggestion for the next release.</figcaption></figure></div></div>
 </div></section>
 
 <section class="s" data-screen-label="05 Emails"><div class="wrap">
