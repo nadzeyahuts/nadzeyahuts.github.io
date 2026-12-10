@@ -1,22 +1,43 @@
 # Nadzeya Huts
 
-> Senior product designer (UX/UI) for fintech and Web3. 16 years in design, 6 in product (UX/UI) design. I design, build and grow digital products with AI, from UX research and prototypes to launch, analytics and SEO. Open to remote and part-time roles.
+> Senior Product Designer (UX/UI) for fintech, banking and B2B SaaS. 16 years in design, 6+ in product design. I design neobanks, lending software, complex B2B platforms and design systems, and I build working prototypes with AI (Claude). Available now: remote (GMT+3), full-time or B2B contract.
 
-Name: Nadzeya Huts. Site: https://nadzeyahuts.github.io/. Contact: nadzeyahuts@gmail.com. Profiles: LinkedIn https://www.linkedin.com/in/nadzeya-huts/, GitHub https://github.com/nadzeyahuts.
+Name: Nadzeya Huts. Site: https://nadzeyahuts.github.io/. Contact: nadzeyahuts@gmail.com, Telegram @NadzeyaHu. Profiles: LinkedIn https://www.linkedin.com/in/nadzeya-huts/, GitHub https://github.com/nadzeyahuts. Languages: English B2, Russian and Belarusian native.
+
+## Key facts
+- Senior Product Designer (UX/UI), RNDpoint Group (fintech and Web3, incl. 4IRE Labs and ABLE Platform), Jan 2024 to Nov 2026; Product Designer (UX/UI) there from Mar 2020.
+- ProcessMIX, a low-code platform for banks: the only product designer for 4+ years; IDE, complex tables, 500+ reusable entities, ~100 business components, 30-page design guideline.
+- Banking: credit document management system (bank and client sides), ABLE Origination, lending decision module.
+- Neobank: 3 portals (mobile, web, admin) on one Material Design 3 system in Figma Variables; KYC/AML, multicurrency, SWIFT/SEPA.
+- Together.fun (Solana): first-deposit flow cut from 8 steps to 4; deposit completion grew from 71% to 86% in an A/B test with 28 participants.
+- AI prototypes with Claude (HTML/CSS/JS): 3 products in about 48 hours instead of ~284 estimated; EarthByt marketplace (38 screens, 3 roles) reached a client demo in 3 days.
+- Websites: for one version of the RNDpoint and ABLE sites, audited 157 pages (67 findings, 19 critical); mobile PageSpeed on a key page 59 to 92; template of 165 reusable blocks; GA4, Tag Manager, Search Console.
+
+## Services
+- Product and UX/UI design for fintech and banking: neobank apps, admin portals, lending and credit software, KYC/AML flows
+- B2B SaaS and complex platforms: data-heavy interfaces, roles and permissions, low-code tools
+- Design systems in Figma Variables
+- Working AI prototypes and MVPs built with Claude in days
+- Website UX audits with GA4 and Search Console setup
+- Marketing and brand visuals: decks, banners, one-pagers
 
 ## Main pages
 - [Home](https://nadzeyahuts.github.io/): positioning, selected work, results
-- [About](https://nadzeyahuts.github.io/about.html): background, skills, how I work with AI
+- [About and FAQ](https://nadzeyahuts.github.io/about.html): background, services, frequently asked questions
 - [AI Lab](https://nadzeyahuts.github.io/ai-lab.html): AI-built prototypes and sites
-- [CV](https://nadzeyahuts.github.io/cv.html): experience and skills
+- [Multidisciplinary work](https://nadzeyahuts.github.io/multidisciplinary.html): brand, decks, banners, motion
+- [CV](https://nadzeyahuts.github.io/cv.html) and [CV PDF](https://nadzeyahuts.github.io/Nadzeya-Huts-CV.pdf)
 
 ## Case studies
-- [RNDpoint and ABLE Platform: website audit and page system](https://nadzeyahuts.github.io/rnd-able.html)
-- [Sentinel: AI-built retirement platform](https://nadzeyahuts.github.io/sentinel.html)
-- [EarthByt: AI-built carbon marketplace](https://nadzeyahuts.github.io/earthbyt.html)
-- [NOVA: AI-built crypto mini-games](https://nadzeyahuts.github.io/nova.html)
-- [4IRE Labs website redesign](https://nadzeyahuts.github.io/4ire-web.html)
+- [ProcessMIX: low-code platform for banks](https://nadzeyahuts.github.io/processmix.html)
+- [NeoBankX: crypto-fiat banking](https://nadzeyahuts.github.io/neobank.html)
 - [Together.fun: Solana Play-to-Earn game](https://nadzeyahuts.github.io/together-fun.html)
+- [RNDpoint and ABLE Platform: website audit and page system](https://nadzeyahuts.github.io/rnd-able.html)
+- [EarthByt: AI-built carbon marketplace](https://nadzeyahuts.github.io/earthbyt.html)
+- [Sentinel: AI-built retirement platform](https://nadzeyahuts.github.io/sentinel.html)
+- [NOVA: AI-built crypto mini-games](https://nadzeyahuts.github.io/nova.html)
+- [Argo](https://nadzeyahuts.github.io/argo.html)
+- [Modernize](https://nadzeyahuts.github.io/modernize.html)
+- [4IRE Labs website redesign](https://nadzeyahuts.github.io/4ire-web.html)
 - [4IRE RWA tokenization platform](https://nadzeyahuts.github.io/4ire.html)
 - [TONS MONEY: RWA investment platform](https://nadzeyahuts.github.io/tons.html)
-- [NeoBankX: crypto-fiat banking](https://nadzeyahuts.github.io/neobank.html)
