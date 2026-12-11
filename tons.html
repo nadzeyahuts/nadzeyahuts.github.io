@@ -48,7 +48,9 @@
   .tons-hero-bg { grid-area:1 / 1; width:100%; height:100%; object-fit:cover; display:block; }
   .tons-hero::after { content:""; grid-area:1 / 1; z-index:1; background:linear-gradient(180deg, rgba(18,17,21,.15) 0%, rgba(18,17,21,.45) 64%, #121115 100%); }
   .tons-hero-inner { grid-area:1 / 1; z-index:2; display:flex; flex-direction:column; align-items:center; text-align:center; justify-content:flex-start; padding-top:clamp(78px,11vh,128px); padding-bottom:clamp(28px,4vh,52px); }
-  .tons-device { width:auto; max-width:100%; max-height:clamp(280px,46vh,560px); display:block; margin:0 auto; }
+  .tons-hero .hero-shot { width:min(960px,100%); max-width:960px!important; margin:0 auto!important; }
+  .tons-hero .hero-shot .tons-device { width:190%!important; max-width:none!important; max-height:none!important; height:auto!important; display:block; margin:-25% 0 -38% -45%!important; pointer-events:none; }
+  .tons-hero { overflow:hidden; }
   .tons-hero .ire-eyebrow { margin-top:clamp(18px,2.4vh,30px); }
   .ire-hero { position:relative; display:grid; }
   .ire-hero > img.cover-img { grid-area:1 / 1; width:100%; height:100%; object-fit:cover; display:block; }
