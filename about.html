@@ -99,7 +99,7 @@ a.mini{color:inherit}a.mini:hover{border-color:rgba(89,188,111,.45)}.mini .ph{wi
 <div class="page wrap">
 <header class="hd hd-bleed"><div class="wrap hd-in"><a class="hd-mark" href="index.html" aria-label="Nadzeya Huts, home">NH<span class="ss">⋆</span><em>2026</em></a><nav class="hd-nav" aria-label="Primary"><a href="index.html#work">Work</a><a href="ai-lab.html">AI Lab</a><a href="about.html" aria-current="page">About</a><a href="Nadzeya-Huts-CV.pdf" download="Nadzeya-Huts-CV.pdf">CV</a></nav><div class="hd-r"><span class="hd-note">Available now: full-time roles &amp; selected projects</span><span class="hd-pill"><i class="hd-dot" aria-hidden="true"></i>Remote</span></div></div></header>
 <main class="home">
-<section>
+<section class="about-left">
 <h1 class="name reveal">About.</h1>
 <div class="me reveal"><img width="96" height="96" style="aspect-ratio:96/96" src="assets/me-192.webp" srcset="assets/me-192.webp 192w, assets/me.webp 480w" sizes="96px" decoding="async" fetchpriority="high" alt="Nadzeya Huts"><p class="role"><span>Senior Product Designer (UX/UI)&nbsp;<span class="ss">⋆</span> <span style="white-space:nowrap">Fintech &amp; Banking</span></span><span>AI prototypes&nbsp;<span class="ss">⋆</span>&nbsp;Design systems</span></p></div>
 <div class="bio reveal">
@@ -110,21 +110,45 @@ a.mini{color:inherit}a.mini:hover{border-color:rgba(89,188,111,.45)}.mini .ph{wi
 <p>I work remotely with product teams, founders and engineers across the US, Europe and beyond. Available now for full-time roles and selected projects.</p>
 <p>Away from the screen: piano, running and the gym, and a lot of books.</p>
 </div>
-<div class="stats reveal">
+</section>
+<section class="about-right">
+<div class="globe-wrap reveal"><canvas id="globe" aria-label="Interactive globe with countries of my projects"></canvas><div class="ghint" id="ghint">Drag to rotate&nbsp;<span class="ss">⋆</span>&nbsp;hover a glowing point</div></div>
+<div class="stats reveal about-stats">
 <div class="stat"><div class="big">16</div><div class="cap">years in design</div></div>
-<div class="stat"><div class="big" id="ctyCount">5</div><div class="cap">countries on the map</div></div>
+<div class="stat"><div class="big" id="ctyCount">15</div><div class="cap">countries on the map</div></div>
+<div class="stat"><div class="big" id="prjCount">32</div><div class="cap">projects on the map</div></div>
 </div>
 </section>
-<section>
-<div class="globe-wrap reveal"><canvas id="globe" aria-label="Interactive globe with countries of my projects"></canvas><div class="ghint" id="ghint">Drag to rotate&nbsp;<span class="ss">⋆</span>&nbsp;hover a glowing point</div></div>
-</section>
 <section id="certifications">
-<style>.certs{display:grid;gap:14px;margin-top:18px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.cert{margin:0;border:1px solid var(--line,#2a2a30);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}.cert img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;background:#f4f4f6}.cert-ph{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#1e1e26;font-size:1.2em;font-weight:600}.cert figcaption{padding:12px 14px;line-height:1.35}.cert-n{font-weight:600}.cert-m{opacity:.7;font-size:.9em}.cert a{color:inherit}</style>
+<style>
+#certifications,#recommendations{grid-column:1/-1}
+#certifications .bio,#recommendations .bio{max-width:none}
+.sl-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sl-head>div{max-width:56ch;display:flex;flex-direction:column;gap:14px}
+.sl-nav{display:flex;gap:10px}
+.sl-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line-2,#3a3a40);background:transparent;color:var(--ink,#fff);display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s,opacity .2s}
+.sl-btn:hover{background:rgba(255,255,255,.06);border-color:var(--ink,#fff)}
+.sl-btn:disabled{opacity:.3;cursor:default;background:transparent;border-color:var(--line-2,#3a3a40)}
+.sl-btn svg{width:18px;height:18px}
+@media(max-width:620px){.sl-nav{display:none}}
+.sl-track{display:grid!important;grid-template-columns:none!important;grid-auto-flow:column;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;margin-top:26px;padding-bottom:4px;overscroll-behavior-x:contain}
+.sl-track::-webkit-scrollbar{display:none}
+.sl-track>*{scroll-snap-align:start}
+.certs.sl-track{grid-auto-columns:calc((100% - 40px)/3)}
+.recs.sl-track{grid-auto-columns:calc((100% - 20px)/2);align-items:stretch}
+@media(max-width:1000px){.certs.sl-track{grid-auto-columns:calc((100% - 20px)/2)}.recs.sl-track{grid-auto-columns:88%}}
+@media(max-width:620px){.certs.sl-track{grid-auto-columns:82%}.recs.sl-track{grid-auto-columns:90%}}
+.sl-dots{display:flex;gap:8px;justify-content:center;margin-top:22px}
+.sl-dots button{width:8px;height:8px;border-radius:8px;border:0;padding:0;background:rgba(255,255,255,.25);cursor:pointer;transition:width .3s,background .3s}
+.sl-dots button.on{width:26px;background:var(--ink,#fff)}
+@media(prefers-reduced-motion:reduce){.sl-track{scroll-behavior:auto}}
+</style>
+<style>.certs{display:grid;gap:14px;margin-top:18px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.cert{margin:0;border:1px solid var(--line,#2a2a30);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:rgba(255,255,255,.02);transition:border-color .25s,transform .25s}.cert:hover{border-color:var(--line-2,#44444c);transform:translateY(-3px)}.cert img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;background:#f4f4f6}.cert-ph{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#1e1e26;font-size:1.2em;font-weight:600}.cert figcaption{padding:16px 18px 18px;line-height:1.45;display:flex;flex-direction:column;gap:4px;flex:1}.cert figcaption br{display:none}.cert figcaption .bio-link{margin-top:auto;padding-top:8px;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:4px}.cert-n{font-weight:600}.cert-m{opacity:.7;font-size:.9em}.cert a{color:inherit}</style>
 <div class="bio reveal">
-<h2>Certifications and learning</h2>
-<p>Courses I complete alongside my work, duplicated from <a class="bio-link" href="https://www.linkedin.com/in/nadzeya-huts/details/certifications/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+<div class="sl-head"><div><h2>Certifications and learning</h2>
+<p>Courses I complete alongside my work, duplicated from <a class="bio-link" href="https://www.linkedin.com/in/nadzeya-huts/details/certifications/" target="_blank" rel="noopener">LinkedIn</a>.</p></div><div class="sl-nav"><button class="sl-btn" type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 6 10l6 6"/></svg></button><button class="sl-btn" type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 4 6 6-6 6"/></svg></button></div></div>
 <!-- How to add a new certificate: put the badge image (webp, about 320x240) into assets/certs/ and copy one <figure class="cert">...</figure> card below, then change the image, title, organisation, date and Verify link. -->
-<div class="certs">
+<div class="certs sl-track" data-slider tabindex="0" aria-label="Certificates, scroll horizontally">
 <figure class="cert"><img src="assets/certs/cert-hubspot-aeo.webp" width="320" height="240" alt="AEO Fundamentals (Answer Engine Optimization) certificate, HubSpot Academy" loading="lazy" decoding="async"><figcaption><span class="cert-n">AEO Fundamentals (Answer Engine Optimization)</span><br><span class="cert-m">HubSpot Academy &mdash; Nov 2026</span><br><a class="bio-link" href="https://app-eu1.hubspot.com/academy/achievements/2l09g68b/en/1/nadzeya-huts/aeo-fundamentals" target="_blank" rel="noopener">Verify&nbsp;→</a></figcaption></figure>
 <figure class="cert"><img src="assets/certs/cert-hubspot-digital-marketing.webp" width="320" height="240" alt="Digital Marketing Certified certificate, HubSpot Academy" loading="lazy" decoding="async"><figcaption><span class="cert-n">Digital Marketing Certified</span><br><span class="cert-m">HubSpot Academy &mdash; Dec 2026</span><br><a class="bio-link" href="https://app-eu1.hubspot.com/academy/achievements/20f5sk39/en/1/nadzeya-huts/digital-marketing-certified" target="_blank" rel="noopener">Verify&nbsp;→</a></figcaption></figure>
 <figure class="cert"><img src="assets/certs/cert-ai-fluency-creative.webp" width="320" height="240" alt="AI Fluency for Creative Work certificate, Anthropic (Claude Academy)" loading="lazy" decoding="async"><figcaption><span class="cert-n">AI Fluency for Creative Work</span><br><span class="cert-m">Anthropic (Claude Academy) &mdash; Nov 2026</span><br><a class="bio-link" href="https://academy.claude.com/verify/0efa59f8cad89b16733063cf893bd0b6" target="_blank" rel="noopener">Verify&nbsp;→</a></figcaption></figure>
@@ -135,29 +159,94 @@ a.mini{color:inherit}a.mini:hover{border-color:rgba(89,188,111,.45)}.mini .ph{wi
 </div>
 </section>
 <section id="recommendations">
-<style>.recs{display:grid;gap:16px;margin-top:18px}@media(min-width:900px){.recs{grid-template-columns:1fr 1fr}}.rec{margin:0;border:1px solid var(--line,#2a2a30);border-radius:16px;padding:20px}.rec-h{display:flex;gap:12px;align-items:center;margin-bottom:12px}.rec-h img,.rec-av{width:48px;height:48px;border-radius:50%;flex:none;object-fit:cover}.rec-av{display:flex;align-items:center;justify-content:center;background:#2a2a35;color:#fff;font-weight:600}.rec-n{font-weight:600;line-height:1.3}.rec-m{opacity:.7;font-size:.9em;line-height:1.3}.rec p{margin:0}.rec blockquote{margin:0}</style>
+<style>
+.rec{position:relative;margin:0;border:1px solid var(--line,#2a2a30);border-radius:22px;padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:22px;overflow:hidden;--ac:#59bc6f}
+.rec-q{position:absolute;font-family:Georgia,serif;font-size:150px;line-height:1;color:var(--ac);opacity:.9;pointer-events:none}
+.rec blockquote{margin:0;position:relative}
+.rec blockquote p{margin:0;font-size:clamp(15px,1.15vw,16.5px);line-height:1.75;color:var(--muted-2,#b7b7bd);text-wrap:pretty;max-width:62ch}
+.rec mark{background:none;color:var(--ink,#fff);font-weight:500;background-image:linear-gradient(transparent 62%,color-mix(in srgb,var(--ac) 32%,transparent) 62%);padding:0 1px}
+.rec-h{display:flex;gap:14px;align-items:center;margin:0;flex-wrap:wrap}
+.rec-h img,.rec-av{width:52px;height:52px;border-radius:50%;flex:none;object-fit:cover;box-shadow:0 0 0 2px var(--ac)}
+.rec-av{display:flex;align-items:center;justify-content:center;background:#24242c;color:#fff;font-weight:600}
+.rec-h>span:not(.rec-tag):not(.rec-av){display:flex;flex-direction:column;gap:2px;min-width:0}
+.rec-n{font-weight:600;font-size:16.5px;color:var(--ink,#fff)}
+.rec-m{color:var(--muted,#8b8b93);font-size:14px}
+.rec-tag{margin-left:auto;font-size:12.5px;padding:6px 12px;border-radius:20px;border:1px solid color-mix(in srgb,var(--ac) 45%,transparent);color:color-mix(in srgb,var(--ac) 80%,#fff)}
+/* 1: author at bottom, quote mark top-left */
+.rcv1{--ac:#59bc6f;padding-top:84px}
+.rcv1 .rec-q{top:6px;left:24px;font-size:110px}
+/* 2: tinted card, author on top */
+.rcv2{--ac:#6f8dff;background:linear-gradient(160deg,rgba(111,141,255,.14),rgba(111,141,255,.02) 55%);border-color:rgba(111,141,255,.28)}
+.rcv2 .rec-h{order:-1;padding-bottom:20px;border-bottom:1px solid rgba(111,141,255,.2)}
+.rcv2 .rec-q{right:22px;bottom:-56px;font-size:200px;opacity:.16}
+/* 3: accent bar on the left, big faded quote */
+.rcv3{--ac:#b38cff;border-left:3px solid var(--ac);border-radius:6px 22px 22px 6px}
+.rcv3 .rec-q{right:26px;top:-14px;font-size:190px;opacity:.14}
+/* 4: warm, author on top, quote inline */
+.rcv4{--ac:#f0b25a;background:radial-gradient(90% 70% at 100% 0%,rgba(240,178,90,.12),transparent 60%)}
+.rcv4 .rec-h{order:-1}
+.rcv4 .rec-q{left:24px;bottom:-70px;font-size:200px;opacity:.12}
+@media(max-width:620px){.rec-tag{margin-left:0}}
+</style>
 <div class="bio reveal">
-<h2>Recommendations</h2>
-<p>From colleagues and clients on <a class="bio-link" href="https://www.linkedin.com/in/nadzeya-huts/details/recommendations/" target="_blank" rel="noopener">LinkedIn</a>.</p>
-<div class="recs">
-<figure class="rec"><figcaption class="rec-h"><img src="assets/rec-anna.webp" width="48" height="48" alt="Анна Арямова" loading="lazy" decoding="async"><span><span class="rec-n">Анна Арямова</span><br><span class="rec-m">Business analyst, RNDpoint &mdash; Worked on the same team</span></span></figcaption><blockquote><p>&ldquo;I worked with Nadzeya at RNDpoint on a Credit Document Management System, where I was the business analyst. She designed both sides of the product: the client portal and the bank&#x27;s side. Lending processes are complex, with many roles, statuses and documents, and Nadzeya quickly got into the business logic and turned our requirements into clear user flows, prototypes and a shared UI kit for both parts. She asked the right questions and was easy to work with as a team member. I&#x27;d be glad to work with her again.&rdquo;</p></blockquote></figure>
-<figure class="rec"><figcaption class="rec-h"><span class="rec-av" aria-hidden="true">IC</span><span><span class="rec-n">Irina Chakur</span><br><span class="rec-m">RNDpoint Group &mdash; Managed Nadzeya directly</span></span></figcaption><blockquote><p>&ldquo;I had the pleasure of working with Nadzeya at RNDpoint Group for over six years. Nadzeya has extensive experience in end-to-end product design across FinTech and Web3, including neobanking solutions, lending software, RWA tokenization platforms, and blockchain-based products. One of her key strengths is her ability to translate complex business requirements into intuitive and user-friendly interfaces. Over the past year, Nadzeya has actively integrated AI tools into her design workflow, helping us accelerate prototyping, validate ideas, and streamline the discovery process with clients. I highly recommend Nadzeya to any team looking for a versatile, forward-thinking, and dependable Product Designer.&rdquo;</p></blockquote></figure>
-<figure class="rec"><figcaption class="rec-h"><img src="assets/rec-olga-k.webp" width="48" height="48" alt="Olga Kurdziuk" loading="lazy" decoding="async"><span><span class="rec-n">Olga Kurdziuk</span><br><span class="rec-m">Marketing, Megatop &mdash; Worked on the same team</span></span></figcaption><blockquote><p>&ldquo;I worked with Nadzeya at Megatop, where she was Lead Graphic Designer and I worked with her from the marketing side. She led a team of designers and a photographer and turned our marketing tasks into finished campaign materials for a large retail chain, organising the team&#x27;s work so that deadlines were met. She also took part in hiring designers for her team. Nadzeya combines a strong visual sense with a clear understanding of marketing goals and she was a reliable partner to work with. I recommend her!&rdquo;</p></blockquote></figure>
-<figure class="rec"><figcaption class="rec-h"><img src="assets/rec-olga-s.webp" width="48" height="48" alt="Ольга Синюкович" loading="lazy" decoding="async"><span><span class="rec-n">Ольга Синюкович</span><br><span class="rec-m">SMM, marketing and events &mdash; Freelance client</span></span></figcaption><blockquote><p>&ldquo;I worked with Nadzeya as a freelance web and graphic designer on materials for our events. She handled a large volume of different items, from web graphics to print, and always delivered on time, even with tight deadlines. She kept everything in one consistent style, responded quickly and took feedback well. A reliable designer I&#x27;m happy to recommend.&rdquo;</p></blockquote></figure>
+<div class="sl-head"><div><h2>Recommendations</h2>
+<p>From colleagues and clients on <a class="bio-link" href="https://www.linkedin.com/in/nadzeya-huts/details/recommendations/" target="_blank" rel="noopener">LinkedIn</a>.</p></div><div class="sl-nav"><button class="sl-btn" type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 6 10l6 6"/></svg></button><button class="sl-btn" type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 4 6 6-6 6"/></svg></button></div></div>
+<div class="recs sl-track" data-slider tabindex="0" aria-label="Recommendations, scroll horizontally">
+<figure class="rec rcv1"><span class="rec-q" aria-hidden="true">&ldquo;</span><blockquote><p>I worked with Nadzeya at RNDpoint on a Credit Document Management System, where I was the business analyst. She designed both sides of the product: the client portal and the bank&#x27;s side. <mark>Lending processes are complex, with many roles, statuses and documents, and Nadzeya quickly got into the business logic and turned our requirements into clear user flows, prototypes and a shared UI kit for both parts.</mark> She asked the right questions and was easy to work with as a team member. I&#x27;d be glad to work with her again.</p></blockquote><figcaption class="rec-h"><img src="assets/rec-anna.webp" width="48" height="48" alt="Анна Арямова" loading="lazy" decoding="async"><span><span class="rec-n">Анна Арямова</span><span class="rec-m">Business analyst, RNDpoint</span></span><span class="rec-tag">Worked on the same team</span></figcaption></figure>
+<figure class="rec rcv2"><span class="rec-q" aria-hidden="true">&ldquo;</span><blockquote><p>I had the pleasure of working with Nadzeya at RNDpoint Group for over six years. Nadzeya has extensive experience in end-to-end product design across FinTech and Web3, including neobanking solutions, lending software, RWA tokenization platforms, and blockchain-based products. <mark>One of her key strengths is her ability to translate complex business requirements into intuitive and user-friendly interfaces.</mark> Over the past year, Nadzeya has actively integrated AI tools into her design workflow, helping us accelerate prototyping, validate ideas, and streamline the discovery process with clients. I highly recommend Nadzeya to any team looking for a versatile, forward-thinking, and dependable Product Designer.</p></blockquote><figcaption class="rec-h"><span class="rec-av" aria-hidden="true">IC</span><span><span class="rec-n">Irina Chakur</span><span class="rec-m">RNDpoint Group</span></span><span class="rec-tag">Managed Nadzeya directly</span></figcaption></figure>
+<figure class="rec rcv3"><span class="rec-q" aria-hidden="true">&ldquo;</span><blockquote><p>I worked with Nadzeya at Megatop, where she was Lead Graphic Designer and I worked with her from the marketing side. She led a team of designers and a photographer and turned our marketing tasks into finished campaign materials for a large retail chain, organising the team&#x27;s work so that deadlines were met. She also took part in hiring designers for her team. <mark>Nadzeya combines a strong visual sense with a clear understanding of marketing goals and she was a reliable partner to work with.</mark> I recommend her!</p></blockquote><figcaption class="rec-h"><img src="assets/rec-olga-k.webp" width="48" height="48" alt="Olga Kurdziuk" loading="lazy" decoding="async"><span><span class="rec-n">Olga Kurdziuk</span><span class="rec-m">Marketing, Megatop</span></span><span class="rec-tag">Worked on the same team</span></figcaption></figure>
+<figure class="rec rcv4"><span class="rec-q" aria-hidden="true">&ldquo;</span><blockquote><p>I worked with Nadzeya as a freelance web and graphic designer on materials for our events. <mark>She handled a large volume of different items, from web graphics to print, and always delivered on time, even with tight deadlines.</mark> She kept everything in one consistent style, responded quickly and took feedback well. A reliable designer I&#x27;m happy to recommend.</p></blockquote><figcaption class="rec-h"><img src="assets/rec-olga-s.webp" width="48" height="48" alt="Ольга Синюкович" loading="lazy" decoding="async"><span><span class="rec-n">Ольга Синюкович</span><span class="rec-m">SMM, marketing and events</span></span><span class="rec-tag">Freelance client</span></figcaption></figure>
 </div>
 </div>
 </section>
+<style>
+.home{align-items:stretch}
+.about-right{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.about-stats{grid-template-columns:repeat(3,auto)!important;justify-content:end;gap:clamp(22px,3vw,44px)!important;max-width:none!important;margin-top:auto!important}
+@media(max-width:900px){.about-stats{justify-content:start}}
+#faq{grid-column:1/-1}#faq .bio{max-width:none}
+.faq-list{margin-top:22px}
+.uxr-acc{border-radius:28px;background:rgba(255,255,255,.02);border:1px solid var(--line,#2a2a30);margin-bottom:16px;transition:background .3s}
+.uxr-acc.open{background:rgba(255,255,255,.03)}
+.uxr-head{width:100%;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:clamp(22px,2.4vw,30px);background:none;border:none;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.uxr-htext{display:flex;flex-direction:column;gap:6px}
+.uxr-num{font-size:14px;color:rgba(255,255,255,.6)}
+.uxr-name{font-family:var(--head);font-weight:500;font-size:clamp(18px,2vw,22px);letter-spacing:-0.01em;color:#fff}
+.uxr-chev{flex:0 0 auto;width:24px;height:24px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:15px;transition:transform .3s ease}
+.uxr-acc.open .uxr-chev{transform:rotate(180deg)}
+.uxr-body{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.2,.7,.2,1)}
+.uxr-inner{padding:0 clamp(22px,2.4vw,30px) clamp(24px,2.6vw,32px)}
+.uxr-inner p{margin:0;max-width:72ch}
+</style>
 <section id="faq">
 <div class="bio reveal">
 <h2>Questions people ask</h2>
-<p><b>What does Nadzeya Huts do?</b><br>Nadzeya Huts is a Senior Product Designer (UX/UI) for fintech, banking and B2B SaaS. She designs neobanks, lending software, complex B2B platforms and design systems, and builds working prototypes with AI. 16 years in design, 6+ in product design.</p>
-<p><b>Which fintech and banking products has she designed?</b><br>A neobank with 3 portals (mobile app, web, admin) on one Material Design 3 system in Figma Variables, with KYC/AML, multicurrency accounts and SWIFT/SEPA. Lending software for banks: a credit document management system for the bank and the client, ABLE Origination and a lending decision module. For 4+ years she was the only product designer on ProcessMIX, a low-code platform for banks.</p>
-<p><b>How fast can she build a working prototype?</b><br>She builds working prototypes with Claude in HTML, CSS and JS: 3 products in about 48 hours instead of the ~284 hours estimated by hand. The EarthByt carbon-credit marketplace (38 screens, 3 roles) reached a client demo in 3 days.</p>
-<p><b>Has her design work improved product metrics?</b><br>Yes. In Together.fun, a Solana game, users dropped off at the first deposit. She cut the flow from 8 steps to 4, and in an A/B test with 28 participants deposit completion grew from 71% to 86%. For one version of the RNDpoint and ABLE websites she audited 157 pages, and mobile PageSpeed on a key page went from 59 to 92.</p>
-<p><b>What services does she offer?</b><br>UX/UI and product design for fintech, banking and B2B SaaS; design systems in Figma Variables; working AI prototypes and MVPs; UX audits of websites with GA4 and Search Console setup; marketing and brand visuals.</p>
-<p><b>How can I work with Nadzeya Huts?</b><br>She works remotely (GMT+3), full-time or on a B2B contract, and is available now. Languages: English B2, Russian and Belarusian native. Contact: nadzeyahuts@gmail.com, Telegram @NadzeyaHu, LinkedIn linkedin.com/in/nadzeya-huts.</p>
+<div class="faq-list">
+<div class="uxr-acc" data-uxr><button class="uxr-head" type="button" aria-expanded="false"><span class="uxr-htext"><span class="uxr-num">01</span><span class="uxr-name">What does Nadzeya Huts do?</span></span><span class="uxr-chev" aria-hidden="true">⌃</span></button><div class="uxr-body"><div class="uxr-inner"><p>Nadzeya Huts is a Senior Product Designer (UX/UI) for fintech, banking and B2B SaaS. She designs neobanks, lending software, complex B2B platforms and design systems, and builds working prototypes with AI. 16 years in design, 6+ in product design.</p></div></div></div>
+<div class="uxr-acc" data-uxr><button class="uxr-head" type="button" aria-expanded="false"><span class="uxr-htext"><span class="uxr-num">02</span><span class="uxr-name">Which fintech and banking products has she designed?</span></span><span class="uxr-chev" aria-hidden="true">⌃</span></button><div class="uxr-body"><div class="uxr-inner"><p>A neobank with 3 portals (mobile app, web, admin) on one Material Design 3 system in Figma Variables, with KYC/AML, multicurrency accounts and SWIFT/SEPA. Lending software for banks: a credit document management system for the bank and the client, ABLE Origination and a lending decision module. For 4+ years she was the only product designer on ProcessMIX, a low-code platform for banks.</p></div></div></div>
+<div class="uxr-acc" data-uxr><button class="uxr-head" type="button" aria-expanded="false"><span class="uxr-htext"><span class="uxr-num">03</span><span class="uxr-name">How fast can she build a working prototype?</span></span><span class="uxr-chev" aria-hidden="true">⌃</span></button><div class="uxr-body"><div class="uxr-inner"><p>She builds working prototypes with Claude in HTML, CSS and JS: 3 products in about 48 hours instead of the ~284 hours estimated by hand. The EarthByt carbon-credit marketplace (38 screens, 3 roles) reached a client demo in 3 days.</p></div></div></div>
+<div class="uxr-acc" data-uxr><button class="uxr-head" type="button" aria-expanded="false"><span class="uxr-htext"><span class="uxr-num">04</span><span class="uxr-name">Has her design work improved product metrics?</span></span><span class="uxr-chev" aria-hidden="true">⌃</span></button><div class="uxr-body"><div class="uxr-inner"><p>Yes. In Together.fun, a Solana game, users dropped off at the first deposit. She cut the flow from 8 steps to 4, and in an A/B test with 28 participants deposit completion grew from 71% to 86%. For one version of the RNDpoint and ABLE websites she audited 157 pages, and mobile PageSpeed on a key page went from 59 to 92.</p></div></div></div>
+<div class="uxr-acc" data-uxr><button class="uxr-head" type="button" aria-expanded="false"><span class="uxr-htext"><span class="uxr-num">05</span><span class="uxr-name">What services does she offer?</span></span><span class="uxr-chev" aria-hidden="true">⌃</span></button><div class="uxr-body"><div class="uxr-inner"><p>UX/UI and product design for fintech, banking and B2B SaaS; design systems in Figma Variables; working AI prototypes and MVPs; UX audits of websites with GA4 and Search Console setup; marketing and brand visuals.</p></div></div></div>
+<div class="uxr-acc" data-uxr><button class="uxr-head" type="button" aria-expanded="false"><span class="uxr-htext"><span class="uxr-num">06</span><span class="uxr-name">How can I work with Nadzeya Huts?</span></span><span class="uxr-chev" aria-hidden="true">⌃</span></button><div class="uxr-body"><div class="uxr-inner"><p>She works remotely (GMT+3), full-time or on a B2B contract, and is available now. Languages: English B2, Russian and Belarusian native. Contact: nadzeyahuts@gmail.com, Telegram @NadzeyaHu, LinkedIn linkedin.com/in/nadzeya-huts.</p></div></div></div>
+</div>
 </div>
 </section>
+<script>
+document.querySelectorAll('[data-slider]').forEach(function(tr){
+  var sec=tr.closest('.bio'),btns=sec.querySelectorAll('.sl-btn'),dots=document.createElement('div');dots.className='sl-dots';tr.after(dots);
+  function step(){var c=tr.children[0];return c?c.getBoundingClientRect().width+20:300}
+  function pages(){return Math.max(1,Math.round((tr.scrollWidth-tr.clientWidth)/step())+1)}
+  function build(){dots.innerHTML='';for(var i=0;i<pages();i++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Go to slide '+(i+1));(function(i){b.onclick=function(){tr.scrollTo({left:i*step()})}})(i);dots.appendChild(b)}upd()}
+  function upd(){var i=Math.round(tr.scrollLeft/step());[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i)});btns[0].disabled=tr.scrollLeft<4;btns[1].disabled=tr.scrollLeft>tr.scrollWidth-tr.clientWidth-4;dots.style.display=pages()>1?'':'none'}
+  btns.forEach(function(b){b.onclick=function(){tr.scrollBy({left:step()*+b.dataset.dir})}});
+  tr.addEventListener('scroll',function(){clearTimeout(tr._t);tr._t=setTimeout(upd,60)},{passive:true});
+  tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){tr.scrollBy({left:step()});e.preventDefault()}if(e.key==='ArrowLeft'){tr.scrollBy({left:-step()});e.preventDefault()}});
+  window.addEventListener('resize',build);build();
+});
+</script>
+<script>
+document.querySelectorAll('[data-uxr]').forEach(function(acc){var b=acc.querySelector('.uxr-body'),h=acc.querySelector('.uxr-head');h.addEventListener('click',function(){var o=acc.classList.contains('open');if(!o){acc.classList.add('open');h.setAttribute('aria-expanded','true');b.style.maxHeight=b.scrollHeight+'px';b.addEventListener('transitionend',function(){if(acc.classList.contains('open'))b.style.maxHeight='none'},{once:true})}else{b.style.maxHeight=b.scrollHeight+'px';requestAnimationFrame(function(){requestAnimationFrame(function(){b.style.maxHeight='0px'})});acc.classList.remove('open');h.setAttribute('aria-expanded','false')}})});
+</script>
 </main>
 <footer class="social">
     <a href="about.html" aria-label="About me"><span class="glyph"><svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="6" r="3.6"></circle><path d="M3 17.2C3 13.9 6.1 11.5 10 11.5s7 2.4 7 5.7c0 .5-.4.8-.9.8H3.9c-.5 0-.9-.3-.9-.8z"></path></svg></span>about</a>
@@ -220,7 +309,7 @@ const PLACES=[
 ['Australia',-33.87,151.2,[['assets/projects/genius-radar.svg','Genius Radar','Website redesign, promo and print materials','2026','https://geniusradar.com/']]],
 ['Anguilla',18.22,-63.05,[['assets/projects/deepsage.svg','DeepSage','Logo, creature, new features','2026',''],['assets/projects/syntra.svg','Syntra','Branding and new features','2025','']]]
 ];
-document.getElementById('ctyCount').textContent=PLACES.length;
+document.getElementById('ctyCount').textContent=PLACES.length;document.getElementById('prjCount').textContent=PLACES.reduce(function(a,p){return a+p[3].length},0);
 const cv=document.getElementById('globe'),wrap=cv.parentElement;
 const R=renderer=>0;
 const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
