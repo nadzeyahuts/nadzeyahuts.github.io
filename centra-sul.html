@@ -41,6 +41,17 @@
 
   /* full-bleed hero cover with overlaid content */
   .ire-hero { position:relative; display:grid; }
+  .cs-swap{position:relative;aspect-ratio:1800/1125;width:100%;overflow:hidden}
+  .cs-hero::after{background:linear-gradient(180deg,rgba(18,17,21,0) 30%,rgba(18,17,21,.82) 60%,#121115 86%)!important}
+  .ire-hero > .cs-swap{grid-area:1 / 1;height:auto!important}
+  .cs-swap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .cs-swap .lt{clip-path:inset(9.5% 88% 0 12.2%);animation:csWipe 10s cubic-bezier(.65,0,.35,1) infinite}
+  .cs-swap .lnw{position:absolute;top:9.5%;bottom:0;left:12.2%;width:75.8%;pointer-events:none;animation:csLine 10s cubic-bezier(.65,0,.35,1) infinite}
+  .cs-swap .ln{position:absolute;top:0;bottom:8%;left:-1px;width:2px;border-radius:2px;background:linear-gradient(transparent,#fff 12%,#fff 80%,transparent);box-shadow:0 0 18px 2px rgba(255,255,255,.35);animation:csFade 10s ease-in-out infinite}
+  @keyframes csWipe{0%,12%{clip-path:inset(9.5% 88% 0 12.2%)}44%,62%{clip-path:inset(9.5% 12% 0 12.2%)}94%,100%{clip-path:inset(9.5% 88% 0 12.2%)}}
+  @keyframes csLine{0%,12%{transform:translateX(0)}44%,62%{transform:translateX(100%)}94%,100%{transform:translateX(0)}}
+  @keyframes csFade{0%,10%{opacity:0}15%,41%{opacity:1}46%,60%{opacity:0}65%,91%{opacity:1}96%,100%{opacity:0}}
+  @media(prefers-reduced-motion:reduce){.cs-swap .lt,.cs-swap .lnw,.cs-swap .ln{animation:none}.cs-swap .lnw{display:none}}
   .ire-hero > img.cover-img { grid-area:1 / 1; width:100%; height:100%; object-fit:cover; display:block; }
   .ire-hero::after { content:""; grid-area:1 / 1; z-index:1; background:linear-gradient(180deg, rgba(18,17,21,0) 38%, rgba(18,17,21,.55) 72%, #121115 100%); }
   .ire-hero-inner { grid-area:1 / 1; z-index:2; align-self:end; display:flex; flex-direction:column; align-items:center; text-align:center; padding-bottom:clamp(28px,4vh,56px); }
@@ -553,8 +564,12 @@
 
 <main>
 
-  <section class="ire-hero" data-screen-label="01 Hero">
-    <img style="aspect-ratio:1536/864" class="cover-img" src="assets/cs/cs-cover.webp" alt="Elephants in the South African bushveld at sunset" />
+  <section class="ire-hero cs-hero" data-screen-label="01 Hero">
+    <div class="cover-img cs-swap" role="img" aria-label="BRIX marketplace switching between night and day themes">
+      <img src="assets/stack-cs.webp" alt="" />
+      <img class="lt" src="assets/stack-cs-light.webp" alt="" />
+      <div class="lnw"><div class="ln"></div></div>
+    </div>
     <div class="ire-hero-inner wrap">
       <p class="ire-eyebrow reveal"><span class="nw">Case study</span> <span class="nw"><span class="ss">⋆</span>&nbsp;DAO governance</span> <span class="nw"><span class="ss">⋆</span>&nbsp;Gold tokenization</span> <span class="nw"><span class="ss">⋆</span>&nbsp;South Africa</span></p>
       <h1 class="ire-title reveal">Centra Sul</h1>
