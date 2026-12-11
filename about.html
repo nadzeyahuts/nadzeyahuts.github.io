@@ -116,7 +116,7 @@ a.mini{color:inherit}a.mini:hover{border-color:rgba(89,188,111,.45)}.mini .ph{wi
 <div class="stats reveal about-stats">
 <div class="stat"><div class="big">16</div><div class="cap">years in design</div></div>
 <div class="stat"><div class="big" id="ctyCount">15</div><div class="cap">countries on the map</div></div>
-<div class="stat"><div class="big" id="prjCount">32</div><div class="cap">projects on the map</div></div>
+<div class="stat"><div class="big" id="prjCount">32+</div><div class="cap">projects on the map</div></div>
 </div>
 </section>
 <section id="certifications">
@@ -160,32 +160,32 @@ a.mini{color:inherit}a.mini:hover{border-color:rgba(89,188,111,.45)}.mini .ph{wi
 </section>
 <section id="recommendations">
 <style>
-.rec{position:relative;margin:0;border:1px solid var(--line,#2a2a30);border-radius:22px;padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:22px;overflow:hidden;--ac:#59bc6f}
-.rec-q{position:absolute;font-family:Georgia,serif;font-size:150px;line-height:1;color:var(--ac);opacity:.9;pointer-events:none}
-.rec blockquote{margin:0;position:relative}
+.rec{position:relative;margin:0;border:1px solid var(--line,#2a2a30);border-radius:22px;padding:clamp(24px,2.6vw,34px);display:flex;flex-direction:column;gap:22px;overflow:hidden;--ac:#ffffff}
+.rec-q{position:absolute;font-family:Georgia,serif;font-size:150px;line-height:1;color:var(--ac);opacity:.35;pointer-events:none}
+.rec blockquote{margin:0;position:relative;flex:1}
 .rec blockquote p{margin:0;font-size:clamp(15px,1.15vw,16.5px);line-height:1.75;color:var(--muted-2,#b7b7bd);text-wrap:pretty;max-width:62ch}
-.rec mark{background:none;color:var(--ink,#fff);font-weight:500;background-image:linear-gradient(transparent 62%,color-mix(in srgb,var(--ac) 32%,transparent) 62%);padding:0 1px}
+.rec mark{background:none;color:var(--ink,#fff);font-weight:500;background-image:linear-gradient(transparent 62%,rgba(255,255,255,.12) 62%);padding:0 1px}
 .rec-h{display:flex;gap:14px;align-items:center;margin:0;flex-wrap:wrap}
-.rec-h img,.rec-av{width:52px;height:52px;border-radius:50%;flex:none;object-fit:cover;box-shadow:0 0 0 2px var(--ac)}
+.rec-h img,.rec-av{width:52px;height:52px;border-radius:50%;flex:none;object-fit:cover;box-shadow:0 0 0 1px var(--line-2,#3a3a40)}
 .rec-av{display:flex;align-items:center;justify-content:center;background:#24242c;color:#fff;font-weight:600}
 .rec-h>span:not(.rec-tag):not(.rec-av){display:flex;flex-direction:column;gap:2px;min-width:0}
 .rec-n{font-weight:600;font-size:16.5px;color:var(--ink,#fff)}
 .rec-m{color:var(--muted,#8b8b93);font-size:14px}
-.rec-tag{margin-left:auto;font-size:12.5px;padding:6px 12px;border-radius:20px;border:1px solid color-mix(in srgb,var(--ac) 45%,transparent);color:color-mix(in srgb,var(--ac) 80%,#fff)}
+.rec-tag{margin-left:auto;font-size:12.5px;padding:6px 12px;border-radius:20px;border:1px solid var(--line-2,#3a3a40);color:var(--muted-2,#b7b7bd)}
 /* 1: author at bottom, quote mark top-left */
-.rcv1{--ac:#59bc6f;padding-top:84px}
+.rcv1{--ac:#ffffff;padding-top:84px}
 .rcv1 .rec-q{top:6px;left:24px;font-size:110px}
 /* 2: tinted card, author on top */
-.rcv2{--ac:#6f8dff;background:linear-gradient(160deg,rgba(111,141,255,.14),rgba(111,141,255,.02) 55%);border-color:rgba(111,141,255,.28)}
-.rcv2 .rec-h{order:-1;padding-bottom:20px;border-bottom:1px solid rgba(111,141,255,.2)}
-.rcv2 .rec-q{right:22px;bottom:-56px;font-size:200px;opacity:.16}
+.rcv2{--ac:#ffffff;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.01) 55%);border-color:var(--line-2,#3a3a40)}
+.rcv2 .rec-h{padding-top:20px;border-top:1px solid var(--line,#2a2a30)}
+.rcv2 .rec-q{right:22px;top:-40px;font-size:200px;opacity:.16}
 /* 3: accent bar on the left, big faded quote */
-.rcv3{--ac:#b38cff;border-left:3px solid var(--ac);border-radius:6px 22px 22px 6px}
+.rcv3{--ac:#ffffff;border-left:3px solid rgba(255,255,255,.55);border-radius:6px 22px 22px 6px}
 .rcv3 .rec-q{right:26px;top:-14px;font-size:190px;opacity:.14}
 /* 4: warm, author on top, quote inline */
-.rcv4{--ac:#f0b25a;background:radial-gradient(90% 70% at 100% 0%,rgba(240,178,90,.12),transparent 60%)}
-.rcv4 .rec-h{order:-1}
-.rcv4 .rec-q{left:24px;bottom:-70px;font-size:200px;opacity:.12}
+.rcv4{--ac:#ffffff;background:radial-gradient(90% 70% at 100% 0%,rgba(255,255,255,.06),transparent 60%)}
+
+.rcv4 .rec-q{right:24px;top:-50px;font-size:200px;opacity:.12}
 @media(max-width:620px){.rec-tag{margin-left:0}}
 </style>
 <div class="bio reveal">
@@ -200,7 +200,9 @@ a.mini{color:inherit}a.mini:hover{border-color:rgba(89,188,111,.45)}.mini .ph{wi
 </div>
 </section>
 <style>
-.home{align-items:stretch}
+.home{align-items:stretch!important}
+.about-right{align-self:stretch!important}
+.about-stats .stat .cap{line-height:1.2}
 .about-right{display:flex;flex-direction:column;justify-content:space-between;gap:28px}
 .about-stats{grid-template-columns:repeat(3,auto)!important;justify-content:end;gap:clamp(22px,3vw,44px)!important;max-width:none!important;margin-top:auto!important}
 @media(max-width:900px){.about-stats{justify-content:start}}
@@ -309,7 +311,7 @@ const PLACES=[
 ['Australia',-33.87,151.2,[['assets/projects/genius-radar.svg','Genius Radar','Website redesign, promo and print materials','2026','https://geniusradar.com/']]],
 ['Anguilla',18.22,-63.05,[['assets/projects/deepsage.svg','DeepSage','Logo, creature, new features','2026',''],['assets/projects/syntra.svg','Syntra','Branding and new features','2025','']]]
 ];
-document.getElementById('ctyCount').textContent=PLACES.length;document.getElementById('prjCount').textContent=PLACES.reduce(function(a,p){return a+p[3].length},0);
+document.getElementById('ctyCount').textContent=PLACES.length;document.getElementById('prjCount').textContent=PLACES.reduce(function(a,p){return a+p[3].length},0)+'+';
 const cv=document.getElementById('globe'),wrap=cv.parentElement;
 const R=renderer=>0;
 const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
